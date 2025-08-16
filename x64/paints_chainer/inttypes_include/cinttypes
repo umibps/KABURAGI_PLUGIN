@@ -1,0 +1,10 @@
+/*
+ *  cinttypes
+ *  (for Visual C++)
+ *
+ *  Copyright (C) 2008 by Kijineko Inc.
+ *  Copyright (C) 2008 by TAKAGI Nobuhisa
+ */
+#pragma once
+#include <cstdint>
+#include <xinttypes.h>

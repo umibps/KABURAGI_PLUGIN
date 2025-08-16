@@ -1,0 +1,8 @@
+#ifndef _INCLUDED_CONFIGURE_H_
+#define _INCLUDED_CONFIGURE_H_
+
+#define CHECK_MEMORY_POOL 0
+
+#define FRAME_RATE 60
+
+#endif	// #ifndef _INCLUDED_CONFIGURE_H_
